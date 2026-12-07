@@ -145,8 +145,10 @@ a { color: var(--g); }
 .cta-sec { padding: clamp(100px, 18vh, 200px) 0; background: radial-gradient(ellipse at 50% 120%, rgba(30,158,74,.12), transparent 60%), var(--bg); }
 .cta-sec .ctas { margin-top: 12px; }
 .mail { color: var(--grey); font-size: 17px; overflow-wrap: anywhere; }
-.thanks { margin-top: 36px; color: var(--grey); font-size: 17px; }
-.thanks strong { color: var(--ink); }
+.sponsor { margin-top: 40px; display: grid; justify-items: center; gap: 6px; padding: 28px 40px; border-radius: 28px; background: #fff; border: 1px solid var(--line); box-shadow: 0 8px 30px rgba(0,0,0,.05); }
+.sponsor-tag { color: var(--g); font-weight: 600; font-size: 15px; }
+.sponsor strong { font-size: clamp(28px, 4.5vw, 40px); font-weight: 800; letter-spacing: -.03em; color: var(--ink); }
+.sponsor-txt { color: var(--grey); font-size: 17px; }
 
 /* Pied de page */
 .foot { background: var(--bg2); padding: 28px 0; font-size: 14px; color: var(--grey); }
