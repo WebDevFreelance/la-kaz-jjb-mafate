@@ -131,6 +131,7 @@ a { color: var(--g); }
 .photos { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .75fr) minmax(0, .75fr); gap: 16px; max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 16px); height: clamp(320px, 46vw, 560px); }
 @media (max-width: 760px) { .photos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; height: 420px; scrollbar-width: none; } .photos::-webkit-scrollbar { display: none; } .photos .photo { flex: 0 0 78%; scroll-snap-align: center; } }
 .club-photo { aspect-ratio: 4 / 5; }
+.club-wide { aspect-ratio: 16 / 9; }
 
 /* Écoles et mairies */
 .two-col { display: grid; gap: 20px; margin-top: clamp(36px, 6vh, 60px); }
