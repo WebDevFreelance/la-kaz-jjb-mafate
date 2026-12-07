@@ -1,6 +1,6 @@
 # JJB à Mafate
 
-Site vitrine du projet JJB à Mafate, porté par le club de jiu-jitsu brésilien Icon JJB (Saint-Paul, La Réunion).
+Site vitrine du projet JJB à Mafate, porté par le club de jiu-jitsu brésilien La Kaz JJB (Saint-Paul, La Réunion).
 
 Site statique en HTML, CSS et JavaScript, publié avec GitHub Pages.
 

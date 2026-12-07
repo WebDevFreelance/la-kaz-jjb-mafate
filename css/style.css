@@ -112,7 +112,7 @@ a { color: var(--g); }
 .ph span { display: flex; align-items: center; gap: 10px; }
 .ph span::before { content: ""; width: 26px; height: 22px; border: 2.5px solid currentColor; border-radius: 6px; box-shadow: inset 0 0 0 4px #e9ede9, inset 0 0 0 7px currentColor; }
 .wide { aspect-ratio: 16 / 9; margin-top: clamp(40px, 7vh, 72px); }
-.tall { aspect-ratio: 4 / 5; }
+.tall { aspect-ratio: 4 / 5; max-height: 640px; }
 .round { width: 128px; height: 128px; border-radius: 50%; margin: 0 auto 22px; font-size: 14px; }
 .round span::before { display: none; }
 .todo { color: #8e8e93; font-style: italic; font-size: 17px; border-left: 3px solid var(--line); padding-left: 12px; text-align: left; }
@@ -123,6 +123,14 @@ a { color: var(--g); }
 .person { background: #fff; border-radius: 28px; padding: 36px 28px; text-align: center; display: grid; gap: 8px; align-content: start; }
 .person h3 { font-size: 26px; font-weight: 700; }
 .role { color: var(--g); font-weight: 600; font-size: 17px; margin-bottom: 8px; }
+
+/* Photos */
+.photo { margin: 0; overflow: hidden; border-radius: 28px; background: var(--bg2); }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s var(--ease); }
+.photo:hover img { transform: scale(1.03); }
+.photos { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .75fr) minmax(0, .75fr); gap: 16px; max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 16px); height: clamp(320px, 46vw, 560px); }
+@media (max-width: 760px) { .photos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; height: 420px; scrollbar-width: none; } .photos::-webkit-scrollbar { display: none; } .photos .photo { flex: 0 0 78%; scroll-snap-align: center; } }
+.club-photo { aspect-ratio: 4 / 5; }
 
 /* Le groupe */
 .team-lead { margin-top: 24px; }
