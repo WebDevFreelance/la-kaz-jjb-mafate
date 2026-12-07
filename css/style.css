@@ -231,3 +231,4 @@ a { color: var(--g); }
 @media (min-width: 860px) { .group:has(.group-solo) { grid-template-columns: 1fr; } .group-solo { aspect-ratio: 16 / 9; } .group-solo img { object-position: center 35%; } }
 .call { margin: 4px 0 0; color: var(--grey); font-size: 17px; }
 .call a { color: var(--g); font-weight: 600; text-decoration: none; }
+.sponsor-logo { width: clamp(120px, 22vw, 160px); height: auto; margin: 6px 0; }
