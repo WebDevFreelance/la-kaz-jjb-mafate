@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://jjbmafate.re/sitemap.xml
+Sitemap: https://webdevfreelance.github.io/jjb-mafate/sitemap.xml

@@ -8,4 +8,4 @@ Site statique en HTML, CSS et JavaScript, publié avec GitHub Pages.
 - `mentions-legales.html`, `confidentialite.html` : pages légales
 - `404.html` : page introuvable
 - `css/style.css`, `js/main.js` : style et animations
-- `CNAME`, `robots.txt`, `sitemap.xml` : domaine et référencement
+- `robots.txt`, `sitemap.xml` : domaine et référencement
