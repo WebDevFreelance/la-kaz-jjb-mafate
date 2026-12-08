@@ -133,6 +133,28 @@ a { color: var(--g); }
 .club-photo { aspect-ratio: 4 / 5; }
 .club-wide { aspect-ratio: 16 / 9; }
 
+/* Carte de Mafate */
+.map-wrap { display: grid; gap: 28px; align-items: center; margin-top: clamp(40px, 7vh, 72px); }
+@media (min-width: 860px) { .map-wrap { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 56px; } }
+.map { margin: 0; background: var(--bg2); border-radius: 28px; padding: 16px; }
+.map-svg { width: 100%; height: auto; display: block; }
+.map-svg .rim { fill: rgba(30,158,74,.08); stroke: var(--g); stroke-width: 3; stroke-dasharray: 2 8; stroke-linecap: round; }
+.map-svg .river { fill: none; stroke: #8fc7e8; stroke-width: 5; stroke-linecap: round; }
+.map-svg .river-l { font-size: 15px; fill: #5a9ec7; font-style: italic; }
+.map-svg text { font-family: Inter, sans-serif; font-size: 19px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: var(--bg2); stroke-width: 5px; stroke-linejoin: round; }
+.map-svg .access text { font-size: 15px; font-weight: 500; fill: var(--grey); }
+.map-svg .sch { fill: var(--g); stroke: #fff; stroke-width: 3; }
+.map-svg .nosch { fill: #fff; stroke: var(--grey); stroke-width: 3; }
+.map-side { display: grid; gap: 16px; text-align: left; }
+.map-side p { color: #3a3a3c; font-size: 18px; }
+.legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.legend li { display: flex; align-items: center; gap: 10px; font-size: 17px; }
+.dot { width: 18px; height: 18px; border-radius: 50%; flex: none; }
+.dot.sch { background: var(--g); }
+.dot.nosch { background: #fff; border: 3px solid var(--grey); }
+.map-note { font-size: 15px !important; color: var(--grey) !important; }
+.foot a { color: var(--g); }
+
 /* Écoles et mairies */
 .two-col { display: grid; gap: 20px; margin-top: clamp(36px, 6vh, 60px); }
 @media (min-width: 820px) { .two-col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
